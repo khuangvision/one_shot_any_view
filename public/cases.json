@@ -1,0 +1,538 @@
+{
+  "featured": {
+    "mode": "view-explorer",
+    "case": "3f1cc96b71511d8af8137a8647842367",
+    "duration": 10,
+    "defaultView": 11
+  },
+  "cases": [
+    {
+      "slug": "test-18c73f6b",
+      "number": 1,
+      "taskId": "18c73f6b6652ccbc55c7a558d5d4ee35",
+      "duration": 10.0,
+      "source": "media/test-18c73f6b-source.mp4",
+      "result": "media/test-18c73f6b-result.mp4",
+      "poster": "media/test-18c73f6b-result.jpg",
+      "sourcePoster": "media/test-18c73f6b-source.jpg",
+      "cloud": "media/test-18c73f6b-cloud.mp4",
+      "cloudPoster": "media/test-18c73f6b-cloud.jpg",
+      "cloudKind": "framewise-3d-camera-trajectory",
+      "inline": {
+        "source": "media/inline/test-18c73f6b-source.mp4",
+        "result": "media/inline/test-18c73f6b-result.mp4",
+        "cloud": "media/inline/test-18c73f6b-cloud.mp4"
+      },
+      "references": [
+        {
+          "type": "scene",
+          "src": "media/references/test-18c73f6b-scene-0.webp",
+          "width": 1536,
+          "height": 960
+        }
+      ]
+    },
+    {
+      "slug": "test-92b3216b",
+      "number": 2,
+      "taskId": "92b3216bc721e140bb787344411ad13d",
+      "duration": 10.0,
+      "source": "media/test-92b3216b-source.mp4",
+      "result": "media/test-92b3216b-result.mp4",
+      "poster": "media/test-92b3216b-result.jpg",
+      "sourcePoster": "media/test-92b3216b-source.jpg",
+      "cloud": "media/test-92b3216b-cloud.mp4",
+      "cloudPoster": "media/test-92b3216b-cloud.jpg",
+      "cloudKind": "framewise-3d-camera-trajectory",
+      "inline": {
+        "source": "media/inline/test-92b3216b-source.mp4",
+        "result": "media/inline/test-92b3216b-result.mp4",
+        "cloud": "media/inline/test-92b3216b-cloud.mp4"
+      },
+      "references": [
+        {
+          "type": "scene",
+          "src": "media/references/test-92b3216b-scene-0.webp",
+          "width": 1536,
+          "height": 960
+        }
+      ]
+    },
+    {
+      "slug": "test-db893b06",
+      "number": 3,
+      "taskId": "db893b0612785d4d8809916fd68057ed",
+      "duration": 10.0,
+      "source": "media/test-db893b06-source.mp4",
+      "result": "media/test-db893b06-result.mp4",
+      "poster": "media/test-db893b06-result.jpg",
+      "sourcePoster": "media/test-db893b06-source.jpg",
+      "cloud": "media/test-db893b06-cloud.mp4",
+      "cloudPoster": "media/test-db893b06-cloud.jpg",
+      "cloudKind": "framewise-3d-camera-trajectory",
+      "inline": {
+        "source": "media/inline/test-db893b06-source.mp4",
+        "result": "media/inline/test-db893b06-result.mp4",
+        "cloud": "media/inline/test-db893b06-cloud.mp4"
+      },
+      "references": [
+        {
+          "type": "character",
+          "src": "media/references/test-db893b06-character-1.webp",
+          "width": 1024,
+          "height": 1472,
+          "subject": "1"
+        },
+        {
+          "type": "character",
+          "src": "media/references/test-db893b06-character-2.webp",
+          "width": 1024,
+          "height": 1472,
+          "subject": "2"
+        },
+        {
+          "type": "character",
+          "src": "media/references/test-db893b06-character-3.webp",
+          "width": 1024,
+          "height": 1472,
+          "subject": "3"
+        },
+        {
+          "type": "character",
+          "src": "media/references/test-db893b06-character-4.webp",
+          "width": 1024,
+          "height": 1472,
+          "subject": "4"
+        },
+        {
+          "type": "scene",
+          "src": "media/references/test-db893b06-scene-0.webp",
+          "width": 1536,
+          "height": 960
+        }
+      ]
+    },
+    {
+      "slug": "test-fabfd818",
+      "number": 4,
+      "taskId": "fabfd8188ada213b0b469500cb410e1b",
+      "duration": 10.0,
+      "source": "media/test-fabfd818-source.mp4",
+      "result": "media/test-fabfd818-result.mp4",
+      "poster": "media/test-fabfd818-result.jpg",
+      "sourcePoster": "media/test-fabfd818-source.jpg",
+      "cloud": "media/test-fabfd818-cloud.mp4",
+      "cloudPoster": "media/test-fabfd818-cloud.jpg",
+      "cloudKind": "framewise-3d-camera-trajectory",
+      "inline": {
+        "source": "media/inline/test-fabfd818-source.mp4",
+        "result": "media/inline/test-fabfd818-result.mp4",
+        "cloud": "media/inline/test-fabfd818-cloud.mp4"
+      },
+      "references": [
+        {
+          "type": "character",
+          "src": "media/references/test-fabfd818-character-1.webp",
+          "width": 1024,
+          "height": 1472,
+          "subject": "1"
+        },
+        {
+          "type": "scene",
+          "src": "media/references/test-fabfd818-scene-0.webp",
+          "width": 1536,
+          "height": 960
+        }
+      ]
+    },
+    {
+      "slug": "test-8cdcaa00",
+      "number": 5,
+      "taskId": "8cdcaa00b74aaa0ab0ba8e049025b57d",
+      "duration": 10.0,
+      "source": "media/test-8cdcaa00-source.mp4",
+      "result": "media/test-8cdcaa00-result.mp4",
+      "poster": "media/test-8cdcaa00-result.jpg",
+      "sourcePoster": "media/test-8cdcaa00-source.jpg",
+      "cloud": "media/test-8cdcaa00-cloud.mp4",
+      "cloudPoster": "media/test-8cdcaa00-cloud.jpg",
+      "cloudKind": "framewise-3d-camera-trajectory",
+      "inline": {
+        "source": "media/inline/test-8cdcaa00-source.mp4",
+        "result": "media/inline/test-8cdcaa00-result.mp4",
+        "cloud": "media/inline/test-8cdcaa00-cloud.mp4"
+      },
+      "references": [
+        {
+          "type": "character",
+          "src": "media/references/test-8cdcaa00-character-1.webp",
+          "width": 1024,
+          "height": 1472,
+          "subject": "1"
+        },
+        {
+          "type": "character",
+          "src": "media/references/test-8cdcaa00-character-2.webp",
+          "width": 1024,
+          "height": 1472,
+          "subject": "2"
+        },
+        {
+          "type": "scene",
+          "src": "media/references/test-8cdcaa00-scene-0.webp",
+          "width": 1536,
+          "height": 960
+        }
+      ]
+    },
+    {
+      "slug": "test-84794f7a",
+      "number": 6,
+      "taskId": "84794f7a820626f0745a4a0dcb2af6f8",
+      "duration": 10.0,
+      "source": "media/test-84794f7a-source.mp4",
+      "result": "media/test-84794f7a-result.mp4",
+      "poster": "media/test-84794f7a-result.jpg",
+      "sourcePoster": "media/test-84794f7a-source.jpg",
+      "cloud": "media/test-84794f7a-cloud.mp4",
+      "cloudPoster": "media/test-84794f7a-cloud.jpg",
+      "cloudKind": "framewise-3d-camera-trajectory",
+      "inline": {
+        "source": "media/inline/test-84794f7a-source.mp4",
+        "result": "media/inline/test-84794f7a-result.mp4",
+        "cloud": "media/inline/test-84794f7a-cloud.mp4"
+      },
+      "references": []
+    },
+    {
+      "slug": "test-8db45beb",
+      "number": 7,
+      "taskId": "8db45beb2ccc559b3a8c6df7f1e02264",
+      "duration": 10.0,
+      "source": "media/test-8db45beb-source.mp4",
+      "result": "media/test-8db45beb-result.mp4",
+      "poster": "media/test-8db45beb-result.jpg",
+      "sourcePoster": "media/test-8db45beb-source.jpg",
+      "cloud": "media/test-8db45beb-cloud.mp4",
+      "cloudPoster": "media/test-8db45beb-cloud.jpg",
+      "cloudKind": "framewise-3d-camera-trajectory",
+      "inline": {
+        "source": "media/inline/test-8db45beb-source.mp4",
+        "result": "media/inline/test-8db45beb-result.mp4",
+        "cloud": "media/inline/test-8db45beb-cloud.mp4"
+      },
+      "references": [
+        {
+          "type": "character",
+          "src": "media/references/test-8db45beb-character-1.webp",
+          "width": 1024,
+          "height": 1472,
+          "subject": "1"
+        },
+        {
+          "type": "character",
+          "src": "media/references/test-8db45beb-character-2.webp",
+          "width": 1024,
+          "height": 1472,
+          "subject": "2"
+        },
+        {
+          "type": "scene",
+          "src": "media/references/test-8db45beb-scene-0.webp",
+          "width": 1536,
+          "height": 960
+        }
+      ]
+    },
+    {
+      "slug": "test-ea811ca9",
+      "number": 8,
+      "taskId": "ea811ca90a75ed358e02768e946a67ef",
+      "duration": 10.0,
+      "source": "media/test-ea811ca9-source.mp4",
+      "result": "media/test-ea811ca9-result.mp4",
+      "poster": "media/test-ea811ca9-result.jpg",
+      "sourcePoster": "media/test-ea811ca9-source.jpg",
+      "cloud": "media/test-ea811ca9-cloud.mp4",
+      "cloudPoster": "media/test-ea811ca9-cloud.jpg",
+      "cloudKind": "framewise-3d-camera-trajectory",
+      "inline": {
+        "source": "media/inline/test-ea811ca9-source.mp4",
+        "result": "media/inline/test-ea811ca9-result.mp4",
+        "cloud": "media/inline/test-ea811ca9-cloud.mp4"
+      },
+      "references": [
+        {
+          "type": "character",
+          "src": "media/references/test-ea811ca9-character-1.webp",
+          "width": 1024,
+          "height": 1472,
+          "subject": "1"
+        },
+        {
+          "type": "scene",
+          "src": "media/references/test-ea811ca9-scene-0.webp",
+          "width": 1536,
+          "height": 960
+        }
+      ]
+    },
+    {
+      "slug": "test-2c665806",
+      "number": 9,
+      "taskId": "2c665806c6b086ff086b3d136b13b116",
+      "duration": 10.0,
+      "source": "media/test-2c665806-source.mp4",
+      "result": "media/test-2c665806-result.mp4",
+      "poster": "media/test-2c665806-result.jpg",
+      "sourcePoster": "media/test-2c665806-source.jpg",
+      "cloud": "media/test-2c665806-cloud.mp4",
+      "cloudPoster": "media/test-2c665806-cloud.jpg",
+      "cloudKind": "framewise-3d-camera-trajectory",
+      "inline": {
+        "source": "media/inline/test-2c665806-source.mp4",
+        "result": "media/inline/test-2c665806-result.mp4",
+        "cloud": "media/inline/test-2c665806-cloud.mp4"
+      },
+      "references": [
+        {
+          "type": "scene",
+          "src": "media/references/test-2c665806-scene-0.webp",
+          "width": 1536,
+          "height": 960
+        }
+      ]
+    },
+    {
+      "slug": "test-71843287",
+      "number": 10,
+      "taskId": "7184328733cf695fc0a2d7f7ff647430",
+      "duration": 4.083,
+      "source": "media/test-71843287-source.mp4",
+      "result": "media/test-71843287-result.mp4",
+      "poster": "media/test-71843287-result.jpg",
+      "sourcePoster": "media/test-71843287-source.jpg",
+      "cloud": "media/test-71843287-cloud.mp4",
+      "cloudPoster": "media/test-71843287-cloud.jpg",
+      "cloudKind": "framewise-3d-camera-trajectory",
+      "inline": {
+        "source": "media/inline/test-71843287-source.mp4",
+        "result": "media/inline/test-71843287-result.mp4",
+        "cloud": "media/inline/test-71843287-cloud.mp4"
+      },
+      "references": [
+        {
+          "type": "character",
+          "src": "media/references/test-71843287-character-1.webp",
+          "width": 1024,
+          "height": 1472,
+          "subject": "1"
+        },
+        {
+          "type": "scene",
+          "src": "media/references/test-71843287-scene-0.webp",
+          "width": 1536,
+          "height": 960
+        }
+      ]
+    },
+    {
+      "slug": "test-53a5aca8",
+      "number": 11,
+      "taskId": "53a5aca8f2a8b9bf8684f3e29317d1d9",
+      "duration": 5.0,
+      "source": "media/test-53a5aca8-source.mp4",
+      "result": "media/test-53a5aca8-result.mp4",
+      "poster": "media/test-53a5aca8-result.jpg",
+      "sourcePoster": "media/test-53a5aca8-source.jpg",
+      "cloud": "media/test-53a5aca8-cloud.mp4",
+      "cloudPoster": "media/test-53a5aca8-cloud.jpg",
+      "cloudKind": "framewise-3d-camera-trajectory",
+      "inline": {
+        "source": "media/inline/test-53a5aca8-source.mp4",
+        "result": "media/inline/test-53a5aca8-result.mp4",
+        "cloud": "media/inline/test-53a5aca8-cloud.mp4"
+      },
+      "references": []
+    },
+    {
+      "slug": "test-8dedae77",
+      "number": 12,
+      "taskId": "8dedae77c863f2baeedc66e2d07a76b0",
+      "duration": 10.0,
+      "source": "media/test-8dedae77-source.mp4",
+      "result": "media/test-8dedae77-result.mp4",
+      "poster": "media/test-8dedae77-result.jpg",
+      "sourcePoster": "media/test-8dedae77-source.jpg",
+      "cloud": "media/test-8dedae77-cloud.mp4",
+      "cloudPoster": "media/test-8dedae77-cloud.jpg",
+      "cloudKind": "framewise-3d-camera-trajectory",
+      "inline": {
+        "source": "media/inline/test-8dedae77-source.mp4",
+        "result": "media/inline/test-8dedae77-result.mp4",
+        "cloud": "media/inline/test-8dedae77-cloud.mp4"
+      },
+      "references": [
+        {
+          "type": "scene",
+          "src": "media/references/test-8dedae77-scene-0.webp",
+          "width": 1536,
+          "height": 960
+        }
+      ]
+    },
+    {
+      "slug": "test-51b5884e",
+      "number": 13,
+      "taskId": "51b5884e133d51943913e03f5d2aa930",
+      "duration": 10.0,
+      "source": "media/test-51b5884e-source.mp4",
+      "result": "media/test-51b5884e-result.mp4",
+      "poster": "media/test-51b5884e-result.jpg",
+      "sourcePoster": "media/test-51b5884e-source.jpg",
+      "cloud": "media/test-51b5884e-cloud.mp4",
+      "cloudPoster": "media/test-51b5884e-cloud.jpg",
+      "cloudKind": "framewise-3d-camera-trajectory",
+      "inline": {
+        "source": "media/inline/test-51b5884e-source.mp4",
+        "result": "media/inline/test-51b5884e-result.mp4",
+        "cloud": "media/inline/test-51b5884e-cloud.mp4"
+      },
+      "references": [
+        {
+          "type": "character",
+          "src": "media/references/test-51b5884e-character-1.webp",
+          "width": 1024,
+          "height": 1472,
+          "subject": "1"
+        },
+        {
+          "type": "scene",
+          "src": "media/references/test-51b5884e-scene-0.webp",
+          "width": 1536,
+          "height": 960
+        }
+      ]
+    },
+    {
+      "slug": "test-a50074c8",
+      "number": 14,
+      "taskId": "a50074c84badec2e42031fb3d8ef06f2",
+      "duration": 10.0,
+      "source": "media/test-a50074c8-source.mp4",
+      "result": "media/test-a50074c8-result.mp4",
+      "poster": "media/test-a50074c8-result.jpg",
+      "sourcePoster": "media/test-a50074c8-source.jpg",
+      "cloud": "media/test-a50074c8-cloud.mp4",
+      "cloudPoster": "media/test-a50074c8-cloud.jpg",
+      "cloudKind": "framewise-3d-camera-trajectory",
+      "inline": {
+        "source": "media/inline/test-a50074c8-source.mp4",
+        "result": "media/inline/test-a50074c8-result.mp4",
+        "cloud": "media/inline/test-a50074c8-cloud.mp4"
+      },
+      "references": [
+        {
+          "type": "character",
+          "src": "media/references/test-a50074c8-character-1.webp",
+          "width": 1024,
+          "height": 1472,
+          "subject": "1"
+        },
+        {
+          "type": "character",
+          "src": "media/references/test-a50074c8-character-2.webp",
+          "width": 1024,
+          "height": 1472,
+          "subject": "2"
+        },
+        {
+          "type": "scene",
+          "src": "media/references/test-a50074c8-scene-0.webp",
+          "width": 1536,
+          "height": 960
+        }
+      ]
+    },
+    {
+      "slug": "test-3a0a0131",
+      "number": 15,
+      "taskId": "3a0a013192cfa200fb4ad57a43f8b7a2",
+      "duration": 5.0,
+      "source": "media/test-3a0a0131-source.mp4",
+      "result": "media/test-3a0a0131-result.mp4",
+      "poster": "media/test-3a0a0131-result.jpg",
+      "sourcePoster": "media/test-3a0a0131-source.jpg",
+      "cloud": "media/test-3a0a0131-cloud.mp4",
+      "cloudPoster": "media/test-3a0a0131-cloud.jpg",
+      "cloudKind": "framewise-3d-camera-trajectory",
+      "inline": {
+        "source": "media/inline/test-3a0a0131-source.mp4",
+        "result": "media/inline/test-3a0a0131-result.mp4",
+        "cloud": "media/inline/test-3a0a0131-cloud.mp4"
+      },
+      "references": [
+        {
+          "type": "character",
+          "src": "media/references/test-3a0a0131-character-1.webp",
+          "width": 1024,
+          "height": 1472,
+          "subject": "1"
+        },
+        {
+          "type": "character",
+          "src": "media/references/test-3a0a0131-character-2.webp",
+          "width": 1024,
+          "height": 1472,
+          "subject": "2"
+        },
+        {
+          "type": "character",
+          "src": "media/references/test-3a0a0131-character-3.webp",
+          "width": 1024,
+          "height": 1472,
+          "subject": "3"
+        },
+        {
+          "type": "scene",
+          "src": "media/references/test-3a0a0131-scene-0.webp",
+          "width": 1536,
+          "height": 960
+        }
+      ]
+    },
+    {
+      "slug": "test-f3e0937d",
+      "number": 16,
+      "taskId": "f3e0937dfd3fda82265566d5b30eedc0",
+      "duration": 10.0,
+      "source": "media/test-f3e0937d-source.mp4",
+      "result": "media/test-f3e0937d-result.mp4",
+      "poster": "media/test-f3e0937d-result.jpg",
+      "sourcePoster": "media/test-f3e0937d-source.jpg",
+      "cloud": "media/test-f3e0937d-cloud.mp4",
+      "cloudPoster": "media/test-f3e0937d-cloud.jpg",
+      "cloudKind": "framewise-3d-camera-trajectory",
+      "inline": {
+        "source": "media/inline/test-f3e0937d-source.mp4",
+        "result": "media/inline/test-f3e0937d-result.mp4",
+        "cloud": "media/inline/test-f3e0937d-cloud.mp4"
+      },
+      "references": [
+        {
+          "type": "character",
+          "src": "media/references/test-f3e0937d-character-1.webp",
+          "width": 1024,
+          "height": 1472,
+          "subject": "1"
+        },
+        {
+          "type": "scene",
+          "src": "media/references/test-f3e0937d-scene-0.webp",
+          "width": 1536,
+          "height": 960
+        }
+      ]
+    }
+  ]
+}

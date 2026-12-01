@@ -1,0 +1,156 @@
+{
+  "checkedAt": "2026-11-11T12:32:36.072302+00:00",
+  "cases": 16,
+  "openingSeconds": 8,
+  "viewClipSeconds": 10,
+  "audio": false,
+  "webReshotResolution": [
+    1344,
+    768
+  ],
+  "sourceResolution": [
+    1456,
+    768
+  ],
+  "allReshotsFromSuperResolution": true,
+  "lowResolutionBannerVideos": false,
+  "cloudPoints": 1056768,
+  "heroJavaScriptBytes": 30447,
+  "previousHeroJavaScriptBytes": 539481,
+  "geometryTransferBytes": 4357395,
+  "staticReleaseBytes": 256823390,
+  "releaseFiles": 213,
+  "checks": {
+    "automaticIntroLoop": true,
+    "refreshShowsIntro": true,
+    "hoverDoesNotInterrupt": true,
+    "actualDownloadProgress": "5%",
+    "desktopHoverAndScroll": true,
+    "mobileTapAndScroll": true,
+    "syncAndLoop": true,
+    "rapidSelection": true,
+    "pausePreserved": true,
+    "reducedMotion": true,
+    "noWebGL": true,
+    "noJavaScript": true,
+    "sixteenCases": true,
+    "isolatedArchiveBuild": true,
+    "isolatedArchiveBrowser": true,
+    "allRequestsLocal": true,
+    "isolatedReleaseHashMatch": true,
+    "nativeGzip": true,
+    "httpDecodedGzip": true,
+    "installedPreview": true,
+    "allReferenceImagesDecoded": true,
+    "referenceTypesMatchGenerationInputs": true,
+    "referencesPreserveOriginalPixels": true,
+    "referencesOnlyLoadInDetails": true,
+    "referenceMobileLayout": true,
+    "nativeVideoIdentityAndResize": true,
+    "galleryOpacity": true,
+    "independentBuildMatches213Files": true,
+    "duplicateBannerTitleRemoved": true
+  },
+  "gallerySourceOpacity": 0.88,
+  "galleryCloudOpacity": 0.5,
+  "references": {
+    "images": 32,
+    "casesWithReferences": 14,
+    "types": [
+      "character",
+      "scene"
+    ],
+    "lossless": true,
+    "originalDimensions": true,
+    "loadedOnDetailOpen": true,
+    "bytes": 35285292,
+    "userReplacements": [
+      {
+        "case": 5,
+        "type": "character",
+        "subject": "1",
+        "input": "ref_char1_full.png",
+        "asset": "public/media/references/test-8cdcaa00-character-1.webp",
+        "width": 1024,
+        "height": 1472,
+        "losslessPixelMatch": true
+      },
+      {
+        "case": 3,
+        "type": "character",
+        "subject": "1",
+        "input": "ref_char1_half.png",
+        "asset": "public/media/references/test-db893b06-character-1.webp",
+        "width": 1024,
+        "height": 1472,
+        "losslessPixelMatch": true
+      },
+      {
+        "case": 3,
+        "type": "character",
+        "subject": "3",
+        "input": "ref_char3_half.png",
+        "asset": "public/media/references/test-db893b06-character-3.webp",
+        "width": 1024,
+        "height": 1472,
+        "losslessPixelMatch": true
+      },
+      {
+        "case": 13,
+        "type": "scene",
+        "subject": null,
+        "input": "ref_scene_front.png",
+        "asset": "public/media/references/test-51b5884e-scene-0.webp",
+        "width": 1536,
+        "height": 960,
+        "losslessPixelMatch": true
+      }
+    ],
+    "replacementsCheckedAt": "2026-11-11T12:18:59.286365+00:00"
+  },
+  "bannerHeading": "Reshoot the moment.",
+  "playbackRegression": {
+    "environment": "Headless Chromium, software GPU, 4x CPU slowdown, 11-second hover sample",
+    "baseline": {
+      "scriptSeeks": 280,
+      "canvasFrameCopies": 135,
+      "selectedFps": 10.892850659394657
+    },
+    "fixed": {
+      "scriptSeeks": 0,
+      "canvasFrameCopies": 0,
+      "selectedFps": 21.621818050424995,
+      "backwardFrames": 0,
+      "sourceFps": 21.439732547678094,
+      "droppedFrames": 15
+    },
+    "method": "Same native video element; gentle circular playback-rate synchronization; no steady-state seeks"
+  },
+  "cameraPaths": {
+    "source": {
+      "label": "Source",
+      "color": "blue",
+      "frames": 240,
+      "fps": 24,
+      "provenance": "reconstruction c2w"
+    },
+    "moving": {
+      "view": 11,
+      "label": "11 \u00b7 Moving",
+      "color": "amber",
+      "frames": 240,
+      "fps": 24,
+      "provenance": "authored reshot camera path"
+    },
+    "sharedInitialPosition": true,
+    "separateLabelsAndFrustums": true,
+    "checkedAt": "2026-11-11T12:31:39.300353+00:00",
+    "checks": {
+      "pathsDistinct": true,
+      "identitiesSurviveFixedSelection": true,
+      "mobileLabels": true,
+      "introLabels": true,
+      "steadyPlaybackWithoutSeeks": true
+    }
+  }
+}

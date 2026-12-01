@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101312">
+  <meta name="description" content="One Shot, Any View: High-Fidelity Video Reshooting with Geometry Guidance and Visual References. Explore generated views with synchronized original videos and 3D reconstruction.">
+  <meta property="og:title" content="One Shot, Any View: High-Fidelity Video Reshooting with Geometry Guidance and Visual References">
+  <meta property="og:description" content="High-Fidelity Video Reshooting with Geometry Guidance and Visual References. Explore synchronized source videos, reconstructed geometry and 11 reshot viewpoints.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://khuangvision.github.io/one_shot_any_view/">
+  <meta property="og:image" content="https://khuangvision.github.io/one_shot_any_view/hero/assets/view-11.webp">
+  <link rel="canonical" href="https://khuangvision.github.io/one_shot_any_view/">
+  <title>One Shot, Any View: High-Fidelity Video Reshooting with Geometry Guidance and Visual References</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="hero/explorer.css">
+  <script>document.documentElement.classList.add('js')</script>
+  <script src="app.js" defer></script><script type="module" src="hero/explorer.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#cases">Skip to cases</a>
+  <header class="site-header"><div class="wrap">
+    <a class="wordmark" href="#top" aria-label="One Shot, Any View home"><svg viewBox="0 0 36 28" aria-hidden="true"><path d="M2 6h22v18H2zM11 2h22v18H11"/><path d="m12 10 7 5-7 5z"/></svg><span>One Shot, Any View</span></a>
+    <nav aria-label="Main navigation"><a href="#film">Showcase</a><a href="#approach">How it works</a><a href="#cases">Explore cases <span aria-hidden="true">↗</span></a></nav>
+  </div></header>
+  <main id="top">
+    <section class="live-hero" id="film" aria-labelledby="hero-title">
+      <div class="hero-identity wrap">
+        <p class="hero-kicker"><span class="status-dot" aria-hidden="true"></span><span class="k-src">Monocular video</span><i aria-hidden="true">→</i><span class="k-geo">4D scene</span><i aria-hidden="true">→</i><span class="k-new">Any camera</span></p>
+        <h1 id="hero-title">One Shot, <span>Any View:</span></h1>
+        <p class="hero-sub">High-Fidelity Video Reshooting with Geometry Guidance and Visual References</p>
+        <div class="project-resources" role="group" aria-label="Project resources">
+          <a class="resource-button" href="https://arxiv.org/abs/2611.24253" target="_blank" rel="noopener noreferrer" aria-label="Paper on arXiv">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3H6a1 1 0 0 0-1 1v16a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V8zM14 3v5h5M9 12h6M9 16h6"/></svg>
+            Paper <span class="resource-note" aria-hidden="true">↗</span>
+          </a>
+          <button class="resource-button resource-button-demo" type="button" disabled title="Demo coming soon" aria-label="Demo (coming soon)">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="4"/><path d="m10 8 6 4-6 4z"/></svg>
+            Demo <span class="resource-note">(coming soon)</span>
+          </button>
+        </div>
+      </div>
+      <div id="hero-player" class="explorer wrap" aria-label="One source video, new viewpoints">
+        <div class="explorer-stage" id="explorer-stage" data-phase="intro">
+          <div class="camera-map" id="camera-map"><canvas aria-hidden="true"></canvas><svg role="img" aria-label="Reconstructed scene, source video camera trajectory, and reshot camera positions and trajectories"></svg></div>
+          <div class="scene-shade" aria-hidden="true"></div>
+          <div class="intro-freeze" id="intro-freeze"><img src="hero/assets/source-freeze.webp" width="1100" height="614" alt="Source frame before reconstruction" fetchpriority="high"><div class="freeze-caption">SOURCE VIDEO</div></div>
+          <div class="intro-scan" id="intro-scan" aria-hidden="true"></div>
+          <div class="board-top"><span id="phase-label">01 / SOURCE VIDEO</span><div class="board-actions"><button id="back-to-views" type="button" hidden>All views ↙</button><button id="skip-intro" type="button">Skip intro →</button><button id="replay-intro" type="button" hidden>Replay intro ↺</button></div></div>
+          <div class="scene-heading" id="scene-heading"><span id="scene-eyebrow">RECONSTRUCT THE SCENE</span><h2 id="scene-title">Reveal the space<br>behind the frame.</h2></div>
+          <div class="overview-heading"><p>Reshoot the moment.</p><span>Every view starts with the source video.</span></div>
+          <svg class="source-branches" viewBox="0 0 1000 562.5" preserveAspectRatio="none" aria-hidden="true"><path class="source-branch" d="M370,430 Q370,330 500,220"/><path d="M500,220 Q300,220 170,105.8"/><path d="M500,220 Q700,220 830,105.8"/><path d="M500,220 Q300,220 170,195.7"/><path d="M500,220 Q700,220 830,195.7"/><path d="M500,220 Q300,220 170,285.8"/><path d="M500,220 Q700,220 830,285.8"/><path d="M500,220 Q300,220 170,375.8"/><path d="M500,220 Q700,220 830,375.8"/><path d="M500,220 Q300,220 170,465.8"/><path d="M500,220 Q700,220 830,465.8"/></svg>
+          <div class="view-choices" id="view-choices" role="group" aria-label="Reshot viewpoints"><button type="button" class="view-tile left-tile" data-view="4" data-label="High left" style="--row:0" aria-pressed="false" aria-label="Compare view 04: High left with source"><img src="hero/assets/view-04.webp" width="224" height="128" alt="" decoding="async"><span><b>04</b> High left</span><i aria-hidden="true">↗</i></button><button type="button" class="view-tile right-tile" data-view="3" data-label="High right" style="--row:0" aria-pressed="false" aria-label="Compare view 03: High right with source"><img src="hero/assets/view-03.webp" width="224" height="128" alt="" decoding="async"><span><b>03</b> High right</span><i aria-hidden="true">↗</i></button><button type="button" class="view-tile left-tile" data-view="1" data-label="Left" style="--row:1" aria-pressed="false" aria-label="Compare view 01: Left with source"><img src="hero/assets/view-01.webp" width="224" height="128" alt="" decoding="async"><span><b>01</b> Left</span><i aria-hidden="true">↗</i></button><button type="button" class="view-tile right-tile" data-view="2" data-label="Right" style="--row:1" aria-pressed="false" aria-label="Compare view 02: Right with source"><img src="hero/assets/view-02.webp" width="224" height="128" alt="" decoding="async"><span><b>02</b> Right</span><i aria-hidden="true">↗</i></button><button type="button" class="view-tile left-tile" data-view="5" data-label="Low left" style="--row:2" aria-pressed="false" aria-label="Compare view 05: Low left with source"><img src="hero/assets/view-05.webp" width="224" height="128" alt="" decoding="async"><span><b>05</b> Low left</span><i aria-hidden="true">↗</i></button><button type="button" class="view-tile right-tile" data-view="6" data-label="Low right" style="--row:2" aria-pressed="false" aria-label="Compare view 06: Low right with source"><img src="hero/assets/view-06.webp" width="224" height="128" alt="" decoding="async"><span><b>06</b> Low right</span><i aria-hidden="true">↗</i></button><button type="button" class="view-tile left-tile" data-view="10" data-label="High" style="--row:3" aria-pressed="false" aria-label="Compare view 10: High with source"><img src="hero/assets/view-10.webp" width="224" height="128" alt="" decoding="async"><span><b>10</b> High</span><i aria-hidden="true">↗</i></button><button type="button" class="view-tile right-tile" data-view="7" data-label="Low" style="--row:3" aria-pressed="false" aria-label="Compare view 07: Low with source"><img src="hero/assets/view-07.webp" width="224" height="128" alt="" decoding="async"><span><b>07</b> Low</span><i aria-hidden="true">↗</i></button><button type="button" class="view-tile left-tile" data-view="9" data-label="Close" style="--row:4" aria-pressed="false" aria-label="Compare view 09: Close with source"><img src="hero/assets/view-09.webp" width="224" height="128" alt="" decoding="async"><span><b>09</b> Close</span><i aria-hidden="true">↗</i></button><button type="button" class="view-tile right-tile" data-view="8" data-label="Wide" style="--row:4" aria-pressed="false" aria-label="Compare view 08: Wide with source"><img src="hero/assets/view-08.webp" width="224" height="128" alt="" decoding="async"><span><b>08</b> Wide</span><i aria-hidden="true">↗</i></button><button type="button" class="view-tile moving-tile" data-view="11" data-label="Moving" aria-pressed="false" aria-label="Compare moving view with source"><img src="hero/assets/view-11.webp" width="224" height="128" alt="" decoding="async"><span><b>11</b> Moving</span><i aria-hidden="true">↗</i></button></div>
+          <section class="source-card" id="source-card" aria-label="Source video"><img src="hero/assets/source.webp" width="640" height="338" alt="Original source video"><video id="explorer-source" muted playsinline loop preload="none" disablepictureinpicture aria-label="Source video"></video><span><i></i> Source video</span></section>
+          <section class="focus-card" id="focus-card" aria-label="Selected reshot comparison" hidden><img id="focus-poster" alt="Selected reshot" width="1344" height="768"><div class="hd-status" id="hd-status" hidden><div><span id="hd-label" role="status">Loading HD…</span><span id="hd-percent" aria-hidden="true"></span></div><progress id="hd-progress" max="1" value="0" aria-label="HD video download progress"></progress><button id="hd-retry" type="button" hidden>Retry HD</button></div><span><b id="view-number">11</b> <span id="view-name">Moving</span><i>Reshot from source</i></span></section>
+          <div class="compare-heading" id="compare-heading">Same moment. A new camera.</div>
+          <div class="board-bottom"><span id="map-caption">Reconstructed from source</span><span class="overview-hint">Hover to compare · Click to keep</span></div>
+        </div>
+        <div class="explorer-controls"><button id="explorer-play" type="button" aria-label="Pause">Ⅱ Pause</button><input id="explorer-seek" type="range" min="0" max="10" step="0.01" value="0" disabled aria-label="Synchronized video playback position"><output id="explorer-time">0.0 / 8.0</output><span id="explorer-status" role="status" aria-live="polite"></span><button id="explorer-retry" type="button" hidden>Retry</button><span class="sync-label">Source → 3D scene → Reshot</span></div>
+      </div>
+      <noscript><style>#hero-player{display:none}</style><div class="wrap nojs-videos"><figure><video controls muted playsinline preload="none" poster="hero/assets/source.webp" src="hero/assets/source.mp4"></video><figcaption>Source video</figcaption></figure><figure><video controls muted playsinline preload="none" poster="hero/assets/view-11.webp" src="hero/assets/view-11.mp4"></video><figcaption>Reshot view</figcaption></figure></div></noscript>
+    </section>
+    <section class="collection" id="cases" aria-labelledby="collection-title">
+      <div class="wrap">
+        <div class="section-heading"><div><p class="eyebrow">SELECTED RESHOOTS / <span id="collection-total">16</span> SELECTED CASES</p><h2 id="collection-title">Find another perspective.</h2></div><p>Follow the 3D scene and camera paths.<br>Scroll to play. Open details for three synchronized views.</p></div>
+        <div class="collection-toolbar"><span class="inline-legend"><span class="status-dot"></span> 3D SCENE + CAMERA PATHS <span class="legend-divider">/</span> ORIGINAL VIDEO</span><span class="case-count" id="case-count" role="status" aria-live="polite">Loading cases…</span></div>
+        <div id="case-grid" class="case-grid" aria-label="Selected video cases"></div>
+        <p id="gallery-error" class="gallery-error" role="alert" hidden>The collection could not load. Please refresh the page. The showcase remains available above.</p>
+        <noscript><p>Enable JavaScript to play the inline case gallery. Source and reshot videos are available above.</p></noscript>
+      </div>
+    </section>
+    <section class="approach wrap" id="approach" aria-labelledby="approach-title">
+      <div class="section-heading"><div><p class="eyebrow">FROM VIDEO TO POSSIBILITY</p><h2 id="approach-title">A different way to see it.</h2></div><p>Keep the moment.<br>Change where you see it from.</p></div>
+      <div class="steps"><article><span class="step-number">01 / INPUT</span><svg viewBox="0 0 130 72" aria-hidden="true"><rect x="3" y="9" width="90" height="53" rx="3"/><path d="m44 24 22 12-22 13zM105 17v38m10-31v24m10-19v14"/></svg><h3>One monocular video</h3><p>Start with an ordinary video from a single camera.</p></article><article><span class="step-number">02 / RECONSTRUCT</span><svg viewBox="0 0 130 72" aria-hidden="true"><path d="m22 20 44-16 43 20-2 30-44 15-41-21zM22 20l41 19 46-15M63 39v30" stroke-dasharray="2 5"/><circle cx="22" cy="20" r="2"/><circle cx="66" cy="4" r="2"/><circle cx="109" cy="24" r="2"/><circle cx="63" cy="39" r="2"/><circle cx="107" cy="54" r="2"/><circle cx="63" cy="69" r="2"/><circle cx="22" cy="48" r="2"/></svg><h3>A dynamic 4D scene</h3><p>Recover the scene’s spatial structure through time.</p></article><article><span class="step-number">03 / REIMAGINE</span><svg viewBox="0 0 130 72" aria-hidden="true"><ellipse cx="66" cy="37" rx="55" ry="25" stroke-dasharray="3 5"/><path d="M41 27h32v25H41zM74 33l17-10v32L74 45zM8 15l14-7-2 16"/></svg><h3>Your camera, your path</h3><p>Generate new viewpoints and designed camera movements.</p></article></div>
+    </section>
+  </main>
+  <section class="citation wrap" aria-labelledby="citation-title">
+    <h2 id="citation-title">Citation</h2>
+    <pre><code>@article{huang2026oneshotanyview,
+  title={One Shot, Any View: High-Fidelity Video Reshooting with Geometry Guidance and Visual References},
+  author={Huang, Kai and Xu, Runze and Ren, Hui and Wu, Taiyi and Li, Xinyuan and Gao, Xun and Liu, Quande and Tang, Dong and Shen, Tongtong and Su, Xuefeng and Zhao, Alan},
+  journal={arXiv preprint arXiv:2611.24253},
+  year={2026},
+  url={https://arxiv.org/abs/2611.24253}
+}</code></pre>
+  </section>
+  <footer class="wrap"><a class="wordmark" href="#top">One Shot, Any View</a><p>High-Fidelity Video Reshooting with Geometry Guidance and Visual References</p><a href="#top">Back to top ↑</a></footer>
+  <template id="case-template"><article class="case-card">
+    <div class="case-meta"><span class="case-number"></span></div>
+    <div class="inline-stage">
+      <div class="main-layer media-layer"><img loading="lazy" decoding="async" alt=""><video class="result-video" muted playsinline disablepictureinpicture disableremoteplayback preload="none" aria-label="Generated view"></video><span class="main-video-label">GENERATED VIEW</span></div>
+      <div class="cloud-pip pip media-layer"><img loading="lazy" decoding="async" alt=""><video class="cloud-video" muted playsinline disablepictureinpicture disableremoteplayback preload="none" aria-label="Framewise 3D point cloud and camera trajectories"></video><span class="pip-label"><i class="status-dot"></i> <span class="label-long">4D SCENE + CAMERA PATHS</span><span class="label-short">4D SCENE</span></span></div>
+      <div class="source-pip pip media-layer"><img loading="lazy" decoding="async" alt=""><video class="source-video" muted playsinline disablepictureinpicture disableremoteplayback preload="none" aria-label="Original source video"></video><span class="pip-label">ORIGINAL</span></div>
+      <button type="button" class="case-detail-open" aria-label="Open detailed case view"><span>View details ↗</span></button>
+    </div>
+    <div class="inline-controls"><button class="case-play" type="button">▶ Play</button><input class="case-seek" type="range" min="0" max="1" step="0.01" value="0" aria-label="Case playback position" disabled><output class="case-time">0:00</output><button class="case-details" type="button">Details ↗</button></div>
+    <p class="case-status" role="status"></p>
+  </article></template>
+  <dialog id="case-dialog" class="detail-dialog" aria-labelledby="dialog-title" aria-describedby="detail-description"><div class="dialog-shell"><div class="dialog-top"><div><p class="eyebrow">SYNCHRONIZED VIEWS</p><h2 id="dialog-title"></h2></div><button id="dialog-close" class="icon-button" type="button" aria-label="Close detailed view">✕</button></div><p id="detail-description">Original video · 3D reconstruction and camera paths · Generated view</p><section class="detail-references" id="detail-references" aria-labelledby="references-title" hidden><h3 id="references-title">Reference images</h3><div class="reference-list" id="reference-list"></div></section><div id="detail-content"></div></div></dialog>
+</body>
+</html>
